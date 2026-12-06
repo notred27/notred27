@@ -45,14 +45,14 @@ Full-stack engineer with a background in applied ML. In college I researched AI-
 ---
 ### Projects
 
-**[Rifting Wrapped](https://github.com/notred27/RiftingWrapped)** · [riftingwrapped.com](https://www.riftingwrapped.com) — Full-stack League of Legends stats visualizer. 600+ active users, Riot-approved, with automated scraping pipelines via GitHub Actions. React, Flask, and MongoDB.
+**[Rifting Wrapped](https://github.com/notred27/RiftingWrapped)** · [riftingwrapped.com](https://www.riftingwrapped.com) — Full-stack League of Legends stats visualizer. 6.2k+ sign-ups, Riot-approved, with automated scraping pipelines via GitHub Actions. React, Flask, and MongoDB.
 
 
 **[URaBot](https://github.com/notred27/URaBOT)** — Chrome extension that detects bot-generated content on Twitter and Bluesky using a fine-tuned DeBERTa V3 model. 85% accuracy, 0.79 F1, trained on 37k+ tweets.
 
-**[AI-Generated Image Classifiers](https://github.com/notred27/AI-Generated-Image-Classifiers)** — Novel CFA interpolation-based classifiers for detecting AI-generated images, achieving higher-than-human accuracy without deep learning. Published at IEEE BigData 2023.
+**[AI-Generated Image Classifiers](https://github.com/notred27/AI-Generated-Image-Classifiers)** — Classifiers for detecting AI-generated images using deep learning and CFA interpolation artifacts, achieving above-human accuracy. Published at IEEE BigData 2023.
 
-**[Under Pressure](https://github.com/YAGOTAGO/UnderPressure)** — 3D Godot game, 1st place and Best Overall at DandyHacks 2025.
+**[Under Pressure](https://github.com/YAGOTAGO/UnderPressure)** — 3D Godot game, 1st Place Overall and 1st Place in the Entertainment Track at DandyHacks 2024.
 
 ---
 
@@ -62,4 +62,4 @@ Full-stack engineer with a background in applied ML. In college I researched AI-
 Michael Reidy, Henry Mallon, Jiebo Luo · IEEE BigData 2023  
 [![DOI](https://img.shields.io/static/v1?label=DOI&message=10.1109%2FBigData59044.2023.10386096&color=36465D&style=flat-square)](https://doi.org/10.1109/BigData59044.2023.10386096)
 
-Designed novel CFA-based classifiers for AI-generated image detection. Fine-tuned 3 CNNs achieving 81.3% accuracy on 2,800 images, outperforming human benchmarks.
+Designed 5 classifiers for AI-generated image detection, including 3 fine-tuned CNNs and 2 based on CFA artifacts. Achieved 73–86% accuracy on a dataset of 2,800 images, outperforming human benchmarks.
