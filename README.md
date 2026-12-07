@@ -14,7 +14,7 @@ Full-stack engineer with a background in applied ML. In college I researched AI-
 
 ### Featured Projects
 
-- **[Rifting Wrapped](https://www.riftingwrapped.com)**: League of Legends stats visualizer with 6.2k+ sign-ups
+- **[Rifting Wrapped](https://www.riftingwrapped.com)**: League of Legends stats visualizer with 7.5k+ sign-ups
 - **[URaBOT](https://huggingface.co/spaces/mreidy3/URaBot)**: bot-text detector with 85% accuracy
 - **[AI-Generated Image Classifiers](https://doi.org/10.1109/BigData59044.2023.10386096)**: first-author paper, IEEE BigData 2023
 - **[Under Pressure](https://tdavies.itch.io/under-pressure)**: 3D Godot game, 1st Place Overall at DandyHacks 2024
