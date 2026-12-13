@@ -1,4 +1,4 @@
-# Hi, I'm Michael Reidy
+Hi, I'm Michael Reidy 
 
 **SWE @ Fora Travel** · NYC
 
