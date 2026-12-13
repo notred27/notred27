@@ -1,13 +1,10 @@
-Hi, I'm Michael Reidy 
-
-**SWE @ Fora Travel** · NYC
 
 <!-- B.S. Computer Science + Mathematics Minor · U of R '25 · Phi Beta Kappa -->
 
 
 ## About Me
 
-Full-stack engineer with a background in applied ML. In college I researched AI-generated image detection (published at IEEE BigData 2023) and complexity results in computational social choice through an NSF REU. Outside of work I build apps and games with friends. Phi Beta Kappa, U of R '25.
+Hi, I'm **Michael Reidy**. Full-stack SWE @ Fora Travel with a background in webdev and applied ML. In college I researched AI-generated image detection (published at IEEE BigData 2023) and complexity results in computational social choice through an NSF REU. Outside of work I build apps and games with friends. Phi Beta Kappa, U of R '25.
 
 
  <a href="https://skillicons.dev">
